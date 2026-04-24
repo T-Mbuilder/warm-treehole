@@ -6,7 +6,7 @@
 
     // ★ Supabase 配置
     const SUPABASE_URL = 'https://sbfqedgznlvnpbhccdsw.supabase.co';
-    const SUPABASE_ANON_KEY = 'sb_publishable_qUMgGAw6ILUEDJ9GQnUk-Q_d4_cDrJH';
+    const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNiZnFlZGd6bmx2bnBiaGNjZHN3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzcwMjcxNDEsImV4cCI6MjA5MjYwMzE0MX0.YplaVwhukmcpPATGDg8YyynbNfaP4F4vzD3_bbTE8os';
     let supabase = null;
     let useCloud = false;
 
