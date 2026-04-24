@@ -5,8 +5,8 @@
     'use strict';
 
     // ★ Supabase 配置
-    const SUPABASE_URL = 'YOUR_SUPABASE_URL';
-    const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY';
+    const SUPABASE_URL = 'https://sbfqedgznlvnpbhccdsw.supabase.co';
+    const SUPABASE_ANON_KEY = 'sb_publishable_qUMgGAw6ILUEDJ9GQnUk-Q_d4_cDrJH';
     let supabase = null;
     let useCloud = false;
 
