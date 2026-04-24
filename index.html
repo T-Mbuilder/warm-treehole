@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Sakura Canvas Background -->
+    <!-- Sakura Canvas -->
     <canvas id="sakuraCanvas"></canvas>
 
     <!-- Page Wrapper -->
@@ -30,133 +30,81 @@
                         <p class="subtitle">～ 说出心里话，世界在温柔倾听 ～</p>
                     </div>
                 </div>
-                <nav class="header-nav">
-                    <span class="nav-deco">🌸</span>
-                    <span class="nav-deco">🍃</span>
-                    <span class="nav-deco">🌷</span>
-                </nav>
             </div>
         </header>
 
-        <!-- Hero Scene with Character -->
+        <!-- ★ Hero Scene — 插画展示区 ★ -->
         <section class="hero-scene">
-            <!-- Sun -->
+            <!-- 阳光 -->
             <div class="sun">
                 <div class="sun-core"></div>
-                <div class="sun-ray r1"></div>
-                <div class="sun-ray r2"></div>
-                <div class="sun-ray r3"></div>
-                <div class="sun-ray r4"></div>
-                <div class="sun-ray r5"></div>
-                <div class="sun-ray r6"></div>
-                <div class="sun-ray r7"></div>
-                <div class="sun-ray r8"></div>
+                <div class="sun-glow"></div>
             </div>
 
-            <!-- Clouds -->
+            <!-- 云朵 -->
             <div class="cloud cloud-1"></div>
             <div class="cloud cloud-2"></div>
             <div class="cloud cloud-3"></div>
 
-            <!-- Main Scene Container -->
-            <div class="scene-container">
-                <!-- Character Canvas -->
-                <canvas id="characterCanvas" width="400" height="500"></canvas>
-
-                <!-- Tree -->
-                <div class="magic-tree">
-                    <div class="tree-crown">
-                        <div class="leaf-cluster lc1"></div>
-                        <div class="leaf-cluster lc2"></div>
-                        <div class="leaf-cluster lc3"></div>
-                        <div class="leaf-cluster lc4"></div>
-                        <div class="leaf-cluster lc5"></div>
-                        <div class="leaf-cluster lc6"></div>
-                        <div class="leaf-cluster lc7"></div>
-                    </div>
-                    <div class="tree-trunk">
-                        <div class="trunk-texture t1"></div>
-                        <div class="trunk-texture t2"></div>
-                        <div class="trunk-texture t3"></div>
-                        <div class="tree-hole-opening">
-                            <div class="hole-inner">
-                                <div class="hole-glow"></div>
-                                <div class="hole-sparkle hs1">✦</div>
-                                <div class="hole-sparkle hs2">✦</div>
-                                <div class="hole-sparkle hs3">✦</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="tree-roots">
-                        <div class="root r1"></div>
-                        <div class="root r2"></div>
-                        <div class="root r3"></div>
-                    </div>
-                </div>
-
-                <!-- Speech Bubble -->
+            <!-- ★ 主插画 — 女孩拥抱大树 ★ -->
+            <div class="hero-illustration">
+                <img src="images/character.png" alt="温暖树洞 — 女孩拥抱大树" class="hero-img" id="heroImg">
+                <!-- 对话气泡 -->
                 <div class="speech-bubble" id="speechBubble">
                     <p>欢迎来到温暖树洞~</p>
                     <p class="heart-text">把心事告诉我吧 ♡</p>
+                    <div class="bubble-tail"></div>
                 </div>
             </div>
 
-            <!-- Ground -->
-            <div class="ground">
-                <div class="grass-row row1">
-                    <span class="grass g1"></span><span class="grass g2"></span><span class="grass g3"></span>
-                    <span class="grass g4"></span><span class="grass g5"></span><span class="grass g6"></span>
-                    <span class="grass g7"></span><span class="grass g8"></span><span class="grass g9"></span>
-                    <span class="grass g10"></span><span class="grass g11"></span><span class="grass g12"></span>
-                </div>
-                <div class="ground-flowers">
-                    <span class="gf gf1">🌸</span>
-                    <span class="gf gf2">🌷</span>
-                    <span class="gf gf3">🌼</span>
-                    <span class="gf gf4">🌻</span>
-                    <span class="gf gf5">🌺</span>
-                    <span class="gf gf6">🌸</span>
-                    <span class="gf gf7">🌷</span>
-                    <span class="gf gf8">🌼</span>
-                </div>
+            <!-- 底部樱花长椅装饰 -->
+            <div class="hero-bottom">
+                <img src="images/tree.png" alt="樱花树下" class="sakura-bench-img">
             </div>
+
+            <!-- 装饰浮动元素 -->
+            <div class="float-deco fd1">✨</div>
+            <div class="float-deco fd2">🌸</div>
+            <div class="float-deco fd3">♡</div>
+            <div class="float-deco fd4">✦</div>
+            <div class="float-deco fd5">🦋</div>
         </section>
 
-        <!-- Warm Divider -->
+        <!-- 分割线 -->
         <div class="section-divider">
             <span>🌸</span>
             <div class="divider-line"></div>
             <span>🌸</span>
         </div>
 
-        <!-- Tree Hole Main Section -->
+        <!-- 树洞主区域 -->
         <section class="tree-hole-section">
             <div class="section-header">
                 <h2>投入你的心事</h2>
                 <p>这里是只属于你的秘密花园，所有的心事都会被温柔收藏</p>
             </div>
 
-            <!-- Message Input Form -->
+            <!-- 输入表单 -->
             <div class="message-form">
                 <div class="form-card">
-                    <!-- Avatar Selection -->
-                    <div class="avatar-row">
-                        <span class="avatar-label">你的身份：</span>
-                        <div class="avatar-list">
-                            <button class="avatar-btn active" data-avatar="🐱" title="小猫咪">🐱</button>
-                            <button class="avatar-btn" data-avatar="🐰" title="小兔子">🐰</button>
-                            <button class="avatar-btn" data-avatar="🦊" title="小狐狸">🦊</button>
-                            <button class="avatar-btn" data-avatar="🐻" title="小熊">🐻</button>
-                            <button class="avatar-btn" data-avatar="🐼" title="熊猫">🐼</button>
-                            <button class="avatar-btn" data-avatar="🦋" title="蝴蝶">🦋</button>
-                            <button class="avatar-btn" data-avatar="🌟" title="小星星">🌟</button>
-                            <button class="avatar-btn" data-avatar="🍀" title="四叶草">🍀</button>
+                    <!-- 头像选择 -->
+                    <div class="select-row">
+                        <span class="select-label">你的身份：</span>
+                        <div class="select-list avatar-list">
+                            <button class="avatar-btn active" data-avatar="🐱">🐱</button>
+                            <button class="avatar-btn" data-avatar="🐰">🐰</button>
+                            <button class="avatar-btn" data-avatar="🦊">🦊</button>
+                            <button class="avatar-btn" data-avatar="🐻">🐻</button>
+                            <button class="avatar-btn" data-avatar="🐼">🐼</button>
+                            <button class="avatar-btn" data-avatar="🦋">🦋</button>
+                            <button class="avatar-btn" data-avatar="🌟">🌟</button>
+                            <button class="avatar-btn" data-avatar="🍀">🍀</button>
                         </div>
                     </div>
-                    <!-- Mood Selection -->
-                    <div class="mood-row">
-                        <span class="mood-label">此刻心情：</span>
-                        <div class="mood-list">
+                    <!-- 心情选择 -->
+                    <div class="select-row">
+                        <span class="select-label">此刻心情：</span>
+                        <div class="select-list mood-list">
                             <button class="mood-btn active" data-mood="happy" data-color="#FFD700">开心 ☀️</button>
                             <button class="mood-btn" data-mood="sad" data-color="#87CEEB">难过 🌧️</button>
                             <button class="mood-btn" data-mood="love" data-color="#FF69B4">恋爱 💕</button>
@@ -164,56 +112,48 @@
                             <button class="mood-btn" data-mood="anxious" data-color="#98FB98">焦虑 🍃</button>
                         </div>
                     </div>
-                    <!-- Text Input -->
+                    <!-- 文字输入 -->
                     <div class="input-area">
                         <textarea id="messageInput" placeholder="在这里写下你的心里话吧～&#10;不管是开心的还是难过的，树洞都会温柔地收下哦 ♡" maxlength="500" rows="5"></textarea>
-                        <div class="textarea-deco top-left">❀</div>
-                        <div class="textarea-deco top-right">❀</div>
-                        <div class="textarea-deco bottom-left">❀</div>
-                        <div class="textarea-deco bottom-right">❀</div>
+                        <div class="textarea-deco tl">❀</div>
+                        <div class="textarea-deco tr">❀</div>
+                        <div class="textarea-deco bl">❀</div>
+                        <div class="textarea-deco br">❀</div>
                     </div>
-                    <!-- Submit Area -->
+                    <!-- 提交 -->
                     <div class="submit-row">
                         <span class="char-count"><span id="charCount">0</span> / 500</span>
                         <button class="submit-btn" id="submitBtn">
-                            <span class="btn-icon-left">🌸</span>
+                            <span>🌸</span>
                             <span class="btn-text">投入树洞</span>
-                            <span class="btn-icon-right">✨</span>
+                            <span>✨</span>
                         </button>
                     </div>
                 </div>
             </div>
 
-            <!-- Messages Display -->
+            <!-- 消息列表 -->
             <div class="messages-area">
-                <div class="messages-header">
-                    <h3>🍃 树洞里的悄悄话 🍃</h3>
-                </div>
-                <div class="messages-list" id="messagesList">
-                    <!-- Messages rendered by JS -->
-                </div>
+                <h3 class="messages-title">🍃 树洞里的悄悄话 🍃</h3>
+                <div class="messages-list" id="messagesList"></div>
                 <div class="empty-state" id="emptyState">
-                    <div class="empty-animation">
-                        <span class="empty-leaf l1">🍃</span>
-                        <span class="empty-leaf l2">🌿</span>
-                        <span class="empty-leaf l3">🍃</span>
-                    </div>
+                    <div class="empty-icon">🌱</div>
                     <p class="empty-title">树洞里还很安静呢～</p>
                     <p class="empty-sub">成为第一个倾诉的人吧！</p>
                 </div>
             </div>
         </section>
 
-        <!-- Warm Quote Section -->
+        <!-- 温暖语录 -->
         <section class="quote-section">
             <div class="quote-card">
-                <div class="quote-marks">"</div>
+                <div class="quote-mark left">"</div>
                 <p class="quote-text" id="quoteText">每一次倾诉，都是一次温柔地拥抱自己</p>
-                <div class="quote-marks end">"</div>
+                <div class="quote-mark right">"</div>
             </div>
         </section>
 
-        <!-- Footer -->
+        <!-- 页脚 -->
         <footer class="site-footer">
             <div class="footer-flowers">
                 <span>🌸</span><span>🌷</span><span>🌸</span><span>🌷</span><span>🌸</span>
@@ -223,41 +163,37 @@
         </footer>
     </div>
 
-    <!-- Floating Music Player -->
+    <!-- 音乐播放器 -->
     <div class="music-player" id="musicPlayer">
         <audio id="bgMusic" loop preload="auto">
             <source src="music.mp3" type="audio/mpeg">
         </audio>
-        <button class="music-btn" id="musicToggle" title="播放/暂停音乐">
-            <div class="music-disc" id="musicDisc">
-                <span class="disc-note">♪</span>
-            </div>
+        <button class="music-btn" id="musicToggle" title="点击播放/暂停">
+            <div class="music-disc" id="musicDisc">♪</div>
         </button>
         <div class="music-panel" id="musicPanel">
             <div class="music-info">
                 <span class="music-name">没有人能心疼我</span>
                 <span class="music-status" id="musicStatus">点击播放</span>
             </div>
-            <div class="music-progress-wrap">
-                <div class="music-progress" id="musicProgress">
-                    <div class="progress-fill" id="progressFill"></div>
-                </div>
-                <div class="music-time">
-                    <span id="currentTime">0:00</span>
-                    <span id="totalTime">0:00</span>
-                </div>
+            <div class="music-progress" id="musicProgress">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="music-time">
+                <span id="currentTime">0:00</span>
+                <span id="totalTime">0:00</span>
             </div>
             <div class="volume-wrap">
-                <span class="vol-icon">🔊</span>
+                <span>🔊</span>
                 <input type="range" id="volumeSlider" min="0" max="100" value="60" class="volume-slider">
             </div>
         </div>
     </div>
 
-    <!-- Toast Notification -->
+    <!-- Toast -->
     <div class="toast" id="toast">
         <span class="toast-icon">🌸</span>
-        <span class="toast-text" id="toastText">心事已被树洞温柔收下～</span>
+        <span class="toast-text" id="toastText"></span>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
